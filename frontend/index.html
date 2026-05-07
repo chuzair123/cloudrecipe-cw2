@@ -8,31 +8,57 @@
 </head>
 <body>
   <div class="container">
-    <h1>CloudRecipe</h1>
-<p>A cloud-native recipe sharing platform using Microsoft Azure.</p>
-<p><strong>Student:</strong> Uzair Saif Ullah | <strong>Module:</strong> COM682 Cloud Native Development</p>
-    <div class="card">
-      <h2>Add Recipe</h2>
 
-      <form id="recipeForm">
-        <input type="text" id="title" placeholder="Recipe title" required />
+    <section class="hero">
+      <h1>CloudRecipe</h1>
+      <p>A cloud-native recipe sharing platform using Microsoft Azure.</p>
+      <p><strong>Student:</strong> Uzair Saif Ullah | <strong>Module:</strong> COM682 Cloud Native Development</p>
+      <span class="badge">Azure Blob Storage • Cosmos DB • REST API • Application Insights</span>
+    </section>
 
-        <input type="text" id="category" placeholder="Category e.g. Dinner" required />
+    <section class="features">
+      <div class="feature">
+        <strong>Cloud Storage</strong>
+        <p>Recipe images are uploaded and stored using Azure Blob Storage.</p>
+      </div>
 
-        <textarea id="ingredients" placeholder="Ingredients" required></textarea>
+      <div class="feature">
+        <strong>NoSQL Database</strong>
+        <p>Recipe metadata is stored in Azure Cosmos DB using JSON documents.</p>
+      </div>
 
-        <textarea id="steps" placeholder="Cooking steps" required></textarea>
+      <div class="feature">
+        <strong>RESTful API</strong>
+        <p>The backend supports create, read, update, and delete operations.</p>
+      </div>
+    </section>
 
-        <input type="file" id="image" accept="image/*" />
+    <section class="grid">
+      <div class="card">
+        <h2>Add New Recipe</h2>
 
-        <button type="submit">Add Recipe</button>
-      </form>
-    </div>
+        <form id="recipeForm">
+          <input type="text" id="title" placeholder="Recipe title" required />
 
-    <div class="card">
-      <h2>Recipes</h2>
-      <div id="recipesList"></div>
-    </div>
+          <input type="text" id="category" placeholder="Category e.g. Dinner" required />
+
+          <textarea id="ingredients" placeholder="Ingredients" required></textarea>
+
+          <textarea id="steps" placeholder="Cooking steps" required></textarea>
+
+          <input type="file" id="image" accept="image/*" />
+
+          <button type="submit">Upload Recipe</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>Shared Recipes</h2>
+        <p>Recipes uploaded through the application will appear below.</p>
+        <div id="recipesList"></div>
+      </div>
+    </section>
+
   </div>
 
   <script src="script.js"></script>
