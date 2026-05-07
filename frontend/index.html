@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CloudRecipe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>CloudRecipe</h1>
+    <p>A cloud-native recipe sharing platform using Microsoft Azure.</p>
+
+    <div class="card">
+      <h2>Add Recipe</h2>
+
+      <form id="recipeForm">
+        <input type="text" id="title" placeholder="Recipe title" required />
+
+        <input type="text" id="category" placeholder="Category e.g. Dinner" required />
+
+        <textarea id="ingredients" placeholder="Ingredients" required></textarea>
+
+        <textarea id="steps" placeholder="Cooking steps" required></textarea>
+
+        <input type="file" id="image" accept="image/*" />
+
+        <button type="submit">Add Recipe</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h2>Recipes</h2>
+      <div id="recipesList"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
